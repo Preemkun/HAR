@@ -77,7 +77,7 @@ Timings come from a single Google Colab session (CNN on GPU, other models on CPU
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── notebooks/HAR_DA_Project.ipynb
+└── notebooks/HAR_DA_Project.ipynb
 ```
 
 ## How to run
